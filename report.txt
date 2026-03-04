@@ -1,0 +1,25 @@
+Mochi's Bamboo Supply Report
+
+Total Bamboo stock
+Type 0: 210
+Type 1: 120
+Type 2: 130
+Type 3: 290
+Type 4: 510
+Type 5: 160
+Type 6: 160
+Type 7: 250
+Type 8: 125
+Top 3 bamboo types:
+1. Type 4 with 510 bamboo
+2. Type 3 with 290 bamboo
+3. Type 7 with 250 bamboo
+
+Supplier Contribution Percentages:
+Supplier ID 103: 10% of total bamboo
+Supplier ID 102: 19% of total bamboo
+Supplier ID 105: 3% of total bamboo
+Supplier ID 101: 15% of total bamboo
+Supplier ID 106: 15% of total bamboo
+Supplier ID 104: 26% of total bamboo
+Supplier ID 107: 8% of total bamboo
